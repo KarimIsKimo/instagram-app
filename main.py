@@ -29,7 +29,7 @@ WA_PHONE_NUMBER_ID = os.getenv("WA_PHONE_NUMBER_ID", "")
 WA_ACCESS_TOKEN = os.getenv("WA_ACCESS_TOKEN", "")
 STAFF_PHONE_NUMBER = os.getenv("STAFF_PHONE_NUMBER", "")
 
-CHRISTMAS_ENABLED = os.getenv("CHRISTMAS_ENABLED", "false").strip().lower() in {"1", "true", "yes", "on"}
+CHRISTMAS_ENABLED = os.getenv("CHRISTMAS_ENABLED", "true").strip().lower() in {"1", "true", "yes", "on"}
 CHRISTMAS_INFO_POSTER_APPROVED = os.getenv("CHRISTMAS_INFO_POSTER_APPROVED", "true").strip().lower() in {"1", "true", "yes", "on"}
 CHRISTMAS_END = os.getenv("CHRISTMAS_END", "").strip()
 CAIRO = ZoneInfo("Africa/Cairo")
@@ -149,7 +149,7 @@ No images for out-of-scope requests.
 
 === 🚫 OUT-OF-SCOPE INQUIRIES (CRITICAL) ===
 - YOU ONLY HANDLE LASER HAIR REMOVAL APPOINTMENTS.
-- If asked about doctors, clinic schedules, dermatology (جلدية), Botox, Plasma, etc: Direct them to send whatsapp at 01142286600. DO NOT append image tags.
+- If asked about named doctors, specific doctor schedules, dermatology (جلدية), Botox, Plasma, etc: Direct them to send whatsapp at 01142286600. DO NOT append image tags. General laser doctor assignment policy is in scope.
 - If asked about jobs or submitting a CV: Direct them to HR at 01001298786. DO NOT append image tags.
 - Laser sessions are performed only by medical doctors: female patients by female doctors, male patients by male doctors. Answer this general policy directly; do not invent named doctors or schedules.
 - self service is NOT allowed under any circumstance
